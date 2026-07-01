@@ -1,1 +1,2 @@
-# Jenny-s-Pizza2
+# Jenny-s-Pizza
+GitHub Tutorial
